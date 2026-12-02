@@ -22,6 +22,8 @@ from users.models import Child
 
 
 class LessonSerializer(serializers.ModelSerializer):
+    """Сериализатор урока."""
+
     is_completed = serializers.SerializerMethodField()
     in_progress = serializers.SerializerMethodField()
 
@@ -61,6 +63,8 @@ class LessonSerializer(serializers.ModelSerializer):
 
 
 class TestSerializer(serializers.ModelSerializer):
+    """Сериализатор теста."""
+
     score = serializers.SerializerMethodField()
     recommendation = serializers.SerializerMethodField()
 
